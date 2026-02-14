@@ -1,8 +1,17 @@
-/*
+.markdown-reading-view code:not(pre code) {
+	cursor: pointer;
+}
 
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
+.inline-code-copy-mod-held .cm-inline-code:not(.cm-formatting) {
+	cursor: pointer;
+}
 
-If your plugin does not need CSS, delete this file.
+@keyframes inline-code-copy-flash {
+	0% { opacity: 1; }
+	50% { opacity: 0.4; }
+	100% { opacity: 1; }
+}
 
-*/
+.inline-code-copy-flash {
+	animation: inline-code-copy-flash 0.4s ease;
+}
